@@ -2,13 +2,14 @@
 
 Centre PC regroupe dans une seule application tout ce qu'il faut pour surveiller et entretenir un PC Windows :
 
-- **Vue d'ensemble** : processeur, carte graphique (pilote, mémoire vidéo, charge), mémoire, disques, réseau.
+- **Vue d'ensemble** : processeur, carte graphique (pilote, mémoire vidéo, charge), mémoire, disques, mises à jour en attente.
+  Les cartes de chaque page se déplacent à la souris.
 - **Températures** : suivi en direct via HWiNFO, historique, alertes et affichage par-dessus les jeux.
 - **Périphériques** : batteries du clavier, de la souris, des manettes Xbox / PlayStation et des appareils Bluetooth, appareils branchés.
 - **Audio** : suivi automatique de la sortie son des jeux, console GoXLR, cartes son (Voicemeeter, Sonar).
 - **Mode jeu** : plan d'alimentation hautes performances, notifications coupées, tout remis comme avant à la sortie.
 - **Mises à jour** : Windows Update, applications, Microsoft Store, Steam et pilotes au même endroit.
-- **Disques** : santé des SSD, usure, analyse de ce qui prend de la place.
+- **Disques** : santé des SSD, usure, optimisation (TRIM / défragmentation), analyse de ce qui prend de la place.
 - **Démarrage** : activer ou désactiver les programmes lancés avec Windows.
 - **Rangement** : tri automatique des captures d'écran, téléchargements et fichiers du bureau (déplacés, jamais supprimés), avec annulation.
 - **Réseau** : Wi-Fi, test de débit, stabilité de la connexion, appareils connectés à la box.
